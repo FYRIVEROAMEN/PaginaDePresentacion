@@ -1,0 +1,141 @@
+.hero-section {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-color);
+  padding: 2rem 0;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 3rem;
+  width: 100%;
+}
+
+/* En pantallas grandes, la foto va a la derecha y el texto a la izquierda */
+@media (min-width: 992px) {
+  .hero-content {
+    flex-direction: row-reverse;
+    text-align: left;
+    justify-content: space-between;
+    gap: 4rem;
+  }
+}
+
+.hero-image-wrapper {
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-image {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--accent-color);
+  box-shadow: 0 0 30px rgba(88, 166, 255, 0.3);
+  background-color: var(--bg-color-light);
+  transition: transform 0.3s ease;
+}
+
+.profile-image:hover {
+  transform: scale(1.05);
+}
+
+.profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (min-width: 992px) {
+  .profile-image {
+    width: 380px;
+    height: 380px;
+  }
+}
+
+.hero-text-wrapper {
+  max-width: 700px;
+}
+
+.greeting {
+  color: var(--accent-color);
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.name {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  color: var(--text-color-heading);
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  color: var(--text-color);
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+}
+
+.description {
+  font-size: 1.1rem;
+  color: var(--text-color);
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+@media (min-width: 992px) {
+  .hero-actions {
+    justify-content: flex-start;
+  }
+}
+
+.action-btn {
+  height: 50px !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  display: flex !important;
+  align-items: center;
+  gap: 8px;
+}
+
+.outline-btn {
+  background: transparent !important;
+  color: var(--text-color) !important;
+  border-color: var(--border-color) !important;
+}
+
+.outline-btn:hover {
+  border-color: var(--accent-color) !important;
+  color: var(--accent-color) !important;
+}
+
+/* Estilo específico para el botón de WhatsApp */
+.whatsapp-btn {
+  background-color: #25D366 !important;
+  border-color: #25D366 !important;
+  color: #ffffff !important;
+}
+
+.whatsapp-btn:hover {
+  background-color: #128C7E !important;
+  border-color: #128C7E !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+}
