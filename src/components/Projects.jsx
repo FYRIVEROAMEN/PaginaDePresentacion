@@ -14,7 +14,7 @@ const Projects = () => {
       technologies: ['React', 'TailwindCSS', 'Supabase', 'Vite'],
       image: '/Stockflowmobile.png',
       repoLink: 'https://github.com/FYRIVEROAMEN',
-      demoLink: 'www.stockshop.com.ar',
+      demoLink: 'https://www.stockshop.com.ar',
       credentials: { user: 'facundoyamilrivero@gmail.com', pass: 'Unarefacil2!' } // ✅ Credenciales
     },
     {
