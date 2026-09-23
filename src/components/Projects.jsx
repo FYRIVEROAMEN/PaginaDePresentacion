@@ -8,14 +8,14 @@ const { Meta } = Card;
 const Projects = () => {
   const projectList = [
     {
-      title: 'StockFlow - Stock Mercadería',
+      title: 'StockShop - Stock y Ecommerce',
       badge: { text: '🚀 3 Clientes ACTIVOS', color: 'green' },
       description: 'Sistema integral de gestión de stock, ventas y clientes mobile-first para comercios retail. Incluye escáner de código de barras, gestión de cobros parciales y deudas, con arquitectura multi-tenant replicable para múltiples locales.',
       technologies: ['React', 'TailwindCSS', 'Supabase', 'Vite'],
       image: '/Stockflowmobile.png',
       repoLink: 'https://github.com/FYRIVEROAMEN',
-      demoLink: 'https://stock-flow-sigma-seven.vercel.app/',
-      credentials: { user: 'admin', pass: 'admin' } // ✅ Credenciales
+      demoLink: 'www.stockshop.com.ar',
+      credentials: { user: 'facundoyamilrivero@gmail.com', pass: 'Unarefacil2!' } // ✅ Credenciales
     },
     {
       title: 'CRM Taller Mecánico',
