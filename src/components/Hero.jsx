@@ -26,11 +26,7 @@ const Hero = () => {
           <h2 className="title">Desarrollador Full Stack & Consultor de Proyectos</h2>
           
           <p className="description">
-            Construyo puentes estratégicos entre las necesidades del negocio y las soluciones técnicas. 
-            Desarrollador Full Stack graduado, especializado en el ecosistema JavaScript (React, Node.js, Express) 
-            y complementado con formación en Gestión de Proyectos. Utilizo la Inteligencia Artificial y 
-            herramientas de automatización (n8n) como copiloto para acelerar el desarrollo, depurar código 
-            y entregar valor real desde el primer día.
+            Transformo necesidades reales de negocio en software funcional y escalable. Desarrollador Full Stack graduado, especializado en TypeScript, React, Node.js, Python y bases de datos SQL (PostgreSQL / Supabase), complementado con formación en Gestión de Proyectos (PMI / Scrum) y más de 10 años de trayectoria operativa y comercial. Diseño y despliego sistemas a medida y productos SaaS en producción —como StockShop—, apoyándome en flujos con Inteligencia Artificial para acelerar el desarrollo y entregar soluciones robustas desde el primer día.
           </p>
 
           <div className="hero-actions animate-fade-in delay-200">
