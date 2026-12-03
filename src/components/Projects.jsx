@@ -8,8 +8,17 @@ const { Meta } = Card;
 const Projects = () => {
   const projectList = [
     {
+      title: 'Volter Soluciones - Servicios Técnicos',
+      badge: { text: '🚀 Cliente Activo', color: 'green' },
+      description: 'Sitio web institucional modular y catálogo de servicios para empresa de electricidad, climatización y mantenimiento técnico. Desplegado en Vercel con dominio propio y arquitectura preparada para la generación automática de presupuestos en PDF con Python.',
+      technologies: ['React', 'Vite', 'CSS3', 'Lucide React'],
+      image: '/volterSoluciones.png',
+      repoLink: 'https://github.com/FYRIVEROAMEN/VolterSoluciones',
+      demoLink: 'https://www.voltersoluciones.com'
+    },
+    {
       title: 'StockShop - Stock y Ecommerce',
-      badge: { text: '🚀 3 Clientes ACTIVOS', color: 'green' },
+      badge: { text: '🚀  Clientes ACTIVOS', color: 'green' },
       description: 'Sistema integral de gestión de stock, ventas y clientes mobile-first para comercios retail. Incluye escáner de código de barras, gestión de cobros parciales y deudas, con arquitectura multi-tenant replicable para múltiples locales.',
       technologies: ['React', 'TailwindCSS', 'Supabase', 'Vite'],
       image: '/Stockflowmobile.png',
@@ -25,15 +34,6 @@ const Projects = () => {
       image: '/clpTaller.png',
       repoLink: 'https://github.com/FYRIVEROAMEN/ClpTallerCrm',
       demoLink: 'https://clptallercrm.onrender.com/'
-    },
-    {
-      title: 'Web Institucional Fletes Luis',
-      badge: { text: ' Cliente Activo', color: 'green' },
-      description: 'Diseño, desarrollo y despliegue de plataforma web responsiva para agencia de logística. Optimización de carga con Vite y enfoque en la experiencia de navegación y captación de clientes mediante formularios.',
-      technologies: ['React', 'Vite', 'Axios', 'CSS3'],
-      image: '/FletesLuis.png',
-      repoLink: 'https://github.com/FYRIVEROAMEN/webPaginaFletes',
-      demoLink: 'https://www.fletesluis.com/'
     },
     {
       title: 'Chocorlatte - POS Gelato & Coffee',
